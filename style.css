@@ -1,0 +1,69 @@
+body {
+
+  background-color: rgb(186, 146, 159);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  
+ 
+}
+
+header {
+  background: #908989;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+header nav a {
+  color: white;
+  margin: 0 15px;
+ text-decoration: underline;
+ font-size: 20px;
+  
+}
+
+section {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.page{
+  text-decoration: underline;
+  
+}
+
+
+
+.project img {
+  margin-bottom: 30px;
+  padding: 30px 30px;  
+}
+
+
+.content{ 
+  text-decoration: underline;
+}
+
+
+.home{
+ 
+  text-decoration: underline bisque;
+}
+
+
+.line{
+  text-decoration: underline pink;
+  font-size: 25px;
+}
+
+
+
+
